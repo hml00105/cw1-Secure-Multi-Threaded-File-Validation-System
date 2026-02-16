@@ -1,0 +1,58 @@
+[
+    {
+        "filename": "corrupted1.txt",
+        "file_path": "/home/argon03/tree/corrupted1.txt",
+        "hash_value": "6ebbc4bbbbd390a5a058d9b370f148bcab25b7b4334f30f67a3922b4d29e8ce3",
+        "status": "VALID",
+        "thread_id": 140655166731968,
+        "timestamp": "2026-02-15 02:05:34"
+    },
+    {
+        "filename": "restricted.txt",
+        "file_path": "/home/argon03/tree/restricted.txt",
+        "hash_value": "ERROR",
+        "status": "ERROR",
+        "thread_id": 140655158339264,
+        "timestamp": "2026-02-15 02:05:34"
+    },
+    {
+        "filename": "valid2.txt",
+        "file_path": "/home/argon03/tree/valid2.txt",
+        "hash_value": "85851e91224c1d38fa2eff77449a90086a1987b1f31cef2bdf6157a2c5f59c8f",
+        "status": "VALID",
+        "thread_id": 140655175124672,
+        "timestamp": "2026-02-15 02:05:34"
+    },
+    {
+        "filename": "veg",
+        "file_path": "/home/argon03/tree/veg",
+        "hash_value": "b6fcbed8a70e18ccf79aee5d505e460f2dd96b0e7a80fc96b90c69b2d1694bf1",
+        "status": "VALID",
+        "thread_id": 140655183517376,
+        "timestamp": "2026-02-15 02:05:34"
+    },
+    {
+        "filename": "empty.txt",
+        "file_path": "/home/argon03/tree/empty.txt",
+        "hash_value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "VALID",
+        "thread_id": 140655166731968,
+        "timestamp": "2026-02-15 02:05:34"
+    },
+    {
+        "filename": "plant",
+        "file_path": "/home/argon03/tree/plant",
+        "hash_value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "VALID",
+        "thread_id": 140655183517376,
+        "timestamp": "2026-02-15 02:05:34"
+    },
+    {
+        "filename": "valid1.txt",
+        "file_path": "/home/argon03/tree/valid1.txt",
+        "hash_value": "85851e91224c1d38fa2eff77449a90086a1987b1f31cef2bdf6157a2c5f59c8f",
+        "status": "VALID",
+        "thread_id": 140655183517376,
+        "timestamp": "2026-02-15 02:05:34"
+    }
+]

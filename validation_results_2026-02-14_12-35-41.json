@@ -1,0 +1,18 @@
+[
+    {
+        "filename": "plant",
+        "file_path": "/home/argon03/tree/plant",
+        "hash_value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "VALID",
+        "thread_id": 140702675277504,
+        "timestamp": "2026-02-14 12:35:41"
+    },
+    {
+        "filename": "veg",
+        "file_path": "/home/argon03/tree/veg",
+        "hash_value": "b6fcbed8a70e18ccf79aee5d505e460f2dd96b0e7a80fc96b90c69b2d1694bf1",
+        "status": "VALID",
+        "thread_id": 140702675277504,
+        "timestamp": "2026-02-14 12:35:41"
+    }
+]
